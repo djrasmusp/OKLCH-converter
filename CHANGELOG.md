@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Verified compatibility with IntelliJ Platform builds up to 2026.3 (263)
+- Upgraded Kotlin to 2.3.20
+- Upgraded Gradle to 9.4.0
+- Upgraded IntelliJ Platform Gradle Plugin to 2.13.1
+- Upgraded Kover to 0.9.7 and Qodana to 2025.3.2
+- Updated GitHub Actions dependencies (gradle/actions 6, codecov-action 6, upload-artifact 7, qodana-action 2025.3.2, url-health-check-action 5)
+
 ## [1.2.0] - 2026-01-12
 
 ### Added
